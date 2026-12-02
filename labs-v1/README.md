@@ -1,6 +1,6 @@
 # OpenCode 1 hands-on labs: handbook
 
-Twelve labs on the SkyRoute flight planner (synthetic code). Each lab is 20 to 40 minutes. Do them in order; later labs reuse files from earlier ones.
+Thirteen labs on the SkyRoute flight planner (synthetic code). Each lab is 20 to 40 minutes. Do them in order; later labs reuse files from earlier ones.
 
 | # | Lab | Time | You build |
 |---|---|---|---|
@@ -16,6 +16,18 @@ Twelve labs on the SkyRoute flight planner (synthetic code). Each lab is 20 to 4
 | 10 | [Plugin and headless](V1-10-plugin-headless.md) | 40 min | An audit plugin and a CI review |
 | 11 | [Skills, before and after](V1-11-skills-before-after.md) | 35 min | Two skills, one reading a PDF |
 | 12 | [Hand off between threads](V1-12-thread-handoff.md) | 25 min | A plan from one session, built in another |
+| 13 | [Capstone: your own problem](V1-13-capstone.md) | 90 min | A small solution to a problem from your own work |
+
+## Workshop path
+
+In the two-day workshop the instructor runs these labs on the big screen while you follow on your laptop: **2, 3, 5, 6, 7, 8** on Day 1 and **9, 11, 10, 12, 13** on Day 2. Labs 1 and 4 are self-study.
+
+Before Lab 5, apply the Lab 4 fix so the test suite can go green. From `labs/skyroute`:
+
+```bash
+cp ../solutions/skyroute/skyroute/route.py skyroute/
+git commit -am "Catch up: Lab 4 fix"
+```
 
 ## Before any lab
 
