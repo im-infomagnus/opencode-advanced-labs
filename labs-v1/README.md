@@ -4,6 +4,7 @@ Thirteen labs on the SkyRoute flight planner (synthetic code). Each lab is 20 to
 
 | # | Lab | Time | You build |
 |---|---|---|---|
+| 0 | [Quick start: first prompt](V1-00-quick-start.md) | 10 min | Proof that OpenCode works on your laptop |
 | 1 | [First session](V1-01-first-session.md) | 20 min | A first edit, undone and redone |
 | 2 | [AGENTS.md](V1-02-agents-md.md) | 20 min | Project rules the agent follows |
 | 3 | [Explore and test](V1-03-explore-test.md) | 35 min | Tests that expose two seeded bugs |
@@ -20,7 +21,11 @@ Thirteen labs on the SkyRoute flight planner (synthetic code). Each lab is 20 to
 
 ## Workshop path
 
-In the two-day workshop the instructor runs these labs on the big screen while you follow on your laptop: **2, 3, 5, 6, 7, 8** on Day 1 and **9, 11, 10, 12, 13** on Day 2. Labs 1 and 4 are self-study.
+In the two-day workshop the instructor runs these labs on the big screen while you follow on your laptop. The slides name labs by title, not number.
+
+- **Day 1:** Quick start, AGENTS.md (2), Explore and test (3), Secure review (5), Commands and skills (6), Agents (7), Guardrails (8).
+- **Day 2:** Skills before and after (11), Plugin and headless (10), Hand off between threads (12), Capstone (13).
+- **Self-study:** First session (1), Debug (4), MCP server (9).
 
 Before Lab 5, apply the Lab 4 fix so the test suite can go green. From `labs/skyroute`:
 
