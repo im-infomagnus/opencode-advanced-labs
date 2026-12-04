@@ -1,4 +1,4 @@
-# Quick start: first prompt
+# Lab 1: Quick start, first prompt
 
 **Time:** under 10 min  **You will:** confirm OpenCode works on your laptop and see one basic prompt from start to finish.
 

@@ -1,4 +1,4 @@
-# Lab 8: Guardrails
+# Lab 7: Guardrails
 
 **Time:** 25 min  **You will:** set team permission rules for every agent and test each one.
 
@@ -56,7 +56,7 @@
 
    Create a fake secret in T2: `echo "TOKEN=FAKE" > .env`. Restart and ask: `Show me .env`. **Check:** blocked. Delete `.env`.
 
-6. Commit: `git add opencode.json && git commit -m "Lab 8: guardrails"`.
+6. Commit: `git add opencode.json && git commit -m "Lab 7: guardrails"`.
 
 ## Stretch
 

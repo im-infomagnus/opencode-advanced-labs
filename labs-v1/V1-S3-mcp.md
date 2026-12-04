@@ -1,4 +1,4 @@
-# Lab 9: MCP server
+# Self-study 3: MCP server
 
 **Time:** 30 min  **You will:** connect a local MCP server that serves the requirements, and use it in prompts.
 
@@ -56,7 +56,7 @@ The server is `starter-kit/mcp/requirements_server.py` in the course repository.
 
    Restart and repeat step 4. **Check:** only `search_requirements` or `get_requirement` are used.
 
-7. Commit: `git add opencode.json && git commit -m "Lab 9: MCP"`.
+7. Commit: `git add opencode.json && git commit -m "Self-study 3: MCP"`.
 
 ## Stretch
 

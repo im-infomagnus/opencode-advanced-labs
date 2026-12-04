@@ -1,4 +1,4 @@
-# Lab 12: Hand off between threads
+# Lab 10: Hand off between threads
 
 **Time:** 25 min  **You will:** research in one session, carry its results into a new session, and keep working from them. No subagents: two separate conversations, with a handoff you can read and check.
 
@@ -29,7 +29,7 @@
    ```bash
    mkdir -p handoff
    opencode export ses_PASTE_ID > handoff/thread-a.json
-   python ../../labs-v1/lab12/thread_to_md.py handoff/thread-a.json > handoff/thread-a.md
+   python ../../labs-v1/lab10/thread_to_md.py handoff/thread-a.json > handoff/thread-a.md
    ```
 
    Open `handoff/thread-a.md`. It keeps the request and the answers and drops tool output, so it is short and holds no file contents.
@@ -47,7 +47,7 @@
    handoff.
    ```
 
-   Approve the edits if Lab 8's rules ask.
+   Approve the edits if Lab 7's rules ask.
 
    **Check:** the answer names a plan step for each change. In T2:
 
@@ -61,14 +61,14 @@
 
 5. **Compare.**
 
-   | | Subagent (Lab 7) | Thread handoff (this lab) |
+   | | Subagent (Lab 6) | Thread handoff (this lab) |
    |---|---|---|
    | Who starts it | The agent | You |
    | What carries over | What the parent passes | What you put in the handoff |
    | Can you read and edit it first? | No | Yes |
    | Can a teammate continue it? | No | Yes, send the handoff file |
 
-6. Commit the work, not the export: `git add skyroute tests && git commit -m "Lab 12: alternate fuel from handoff"`.
+6. Commit the work, not the export: `git add skyroute tests && git commit -m "Lab 10: alternate fuel from handoff"`.
 
 ## Why it works
 

@@ -1,4 +1,4 @@
-# Lab 6: Commands and skills
+# Lab 5: Commands and skills
 
 **Time:** 30 min  **You will:** turn a prompt you repeat into a `/command`, and package a checklist as a skill.
 
@@ -53,7 +53,7 @@
 
    **Check:** the session shows the `secure-review` skill being loaded, and findings use the checklist format.
 
-5. Commit: `git add .opencode && git commit -m "Lab 6: command and skill"`.
+5. Commit: `git add .opencode && git commit -m "Lab 5: command and skill"`.
 
 ## Stretch
 
