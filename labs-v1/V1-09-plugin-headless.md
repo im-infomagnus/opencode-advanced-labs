@@ -1,4 +1,4 @@
-# Lab 10: Plugin and headless
+# Lab 9: Plugin and headless
 
 **Time:** 40 min  **You will:** write a plugin that audits and blocks tool calls, then run a review from a script with no TUI.
 
@@ -48,13 +48,13 @@
 
    Restart and repeat step 3. **Check:** both paths are blocked.
 
-5. Add `audit.log` to `.gitignore`, then commit: `git add -A . && git commit -m "Lab 10: audit plugin"`.
+5. Add `audit.log` to `.gitignore`, then commit: `git add -A . && git commit -m "Lab 9: audit plugin"`.
 
 ## Part B: headless review (20 min)
 
 1. Make a change to review in T2: set `DEFAULT_CONTINGENCY_PCT = 10.0` in `skyroute/fuel.py`.
 
-2. Run the reviewer from Lab 7 with no TUI:
+2. Run the reviewer from Lab 6 with no TUI:
 
    ```bash
    opencode run --agent reviewer "Review the uncommitted changes. Output a markdown list of findings with file:line and the requirement ID they affect." > review.md
@@ -83,7 +83,7 @@
 
    Restore the file first (`git checkout -- skyroute/fuel.py`), then run `bash ci-review.sh`. **Check:** the tests run first, then `review.md` is written.
 
-5. Commit: `rm review.md review.json && git add ci-review.sh && git commit -m "Lab 10: CI review"`.
+5. Commit: `rm review.md review.json && git add ci-review.sh && git commit -m "Lab 9: CI review"`.
 
 ## Stretch
 

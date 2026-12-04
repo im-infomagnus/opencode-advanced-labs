@@ -1,4 +1,4 @@
-# Lab 4: Debug
+# Self-study 2: Debug
 
 **Time:** 25 min  **You will:** debug a failing test with hypotheses and an experiment before any fix.
 
@@ -44,7 +44,7 @@
 
    ```bash
    python -m skyroute plan --route KDVT,ZUNIX,KMSP --gs 450 --burn 2400
-   git commit -am "Lab 4: include every leg in total distance"
+   git commit -am "Self-study 2: include every leg in total distance"
    ```
 
    **Check:** `Total distance:   1101.5 NM` (it was `187.2 NM`).

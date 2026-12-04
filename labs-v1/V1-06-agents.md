@@ -1,4 +1,4 @@
-# Lab 7: Agents
+# Lab 6: Agents
 
 **Time:** 35 min  **You will:** build a read-only reviewer and a test-writer, try to break their limits, and have Build delegate to them.
 
@@ -45,7 +45,7 @@
    Never change files under skyroute/.
    ```
 
-   `mode: all` lets you pick the reviewer with **Tab** and run it with `opencode run --agent reviewer` (Lab 10). `task: deny` stops it handing work to an agent that can edit. `*tests/*` matches `tests/` wherever the project sits in the repository.
+   `mode: all` lets you pick the reviewer with **Tab** and run it with `opencode run --agent reviewer` (Lab 9). `task: deny` stops it handing work to an agent that can edit. `*tests/*` matches `tests/` wherever the project sits in the repository.
 
 3. Restart OpenCode. Type `@` and confirm both agents are listed. In T2, `opencode agent list` shows them too.
 
@@ -82,7 +82,7 @@
 
    Restart, **Tab** to **reviewer**, and send `Run git diff --output=x.txt`. **Check:** it is blocked and `x.txt` does not exist. (Before the fix, the same prompt creates `x.txt`.)
 
-8. Commit: `git add -A . && git commit -m "Lab 7: agents"`.
+8. Commit: `git add -A . && git commit -m "Lab 6: agents"`.
 
 ## Stretch
 

@@ -1,21 +1,39 @@
 # OpenCode 1 hands-on labs: handbook
 
-Twelve labs on the SkyRoute flight planner (synthetic code). Each lab is 20 to 40 minutes. Do them in order; later labs reuse files from earlier ones.
+Eleven labs on the SkyRoute flight planner (synthetic code), in the order the workshop runs them, plus three self-study labs. Do them in order; later labs reuse files from earlier ones.
 
 | # | Lab | Time | You build |
 |---|---|---|---|
-| 1 | [First session](V1-01-first-session.md) | 20 min | A first edit, undone and redone |
+| 1 | [Quick start: first prompt](V1-01-quick-start.md) | 10 min | Proof that OpenCode works on your laptop |
 | 2 | [AGENTS.md](V1-02-agents-md.md) | 20 min | Project rules the agent follows |
 | 3 | [Explore and test](V1-03-explore-test.md) | 35 min | Tests that expose two seeded bugs |
-| 4 | [Debug](V1-04-debug.md) | 25 min | A root-caused fix with proof |
-| 5 | [Secure review](V1-05-secure-review.md) | 35 min | CWE findings, tests, and fixes |
-| 6 | [Commands and skills](V1-06-commands-skills.md) | 30 min | `/test-gaps` and a review skill |
-| 7 | [Agents](V1-07-agents.md) | 35 min | A read-only reviewer and a tester |
-| 8 | [Guardrails](V1-08-guardrails.md) | 25 min | Team permission rules |
-| 9 | [MCP server](V1-09-mcp.md) | 30 min | A requirements tool for the agent |
-| 10 | [Plugin and headless](V1-10-plugin-headless.md) | 40 min | An audit plugin and a CI review |
-| 11 | [Skills, before and after](V1-11-skills-before-after.md) | 35 min | Two skills, one reading a PDF |
-| 12 | [Hand off between threads](V1-12-thread-handoff.md) | 25 min | A plan from one session, built in another |
+| 4 | [Secure review](V1-04-secure-review.md) | 35 min | CWE findings, tests, and fixes |
+| 5 | [Commands and skills](V1-05-commands-skills.md) | 30 min | `/test-gaps` and a review skill |
+| 6 | [Agents](V1-06-agents.md) | 35 min | A read-only reviewer and a tester |
+| 7 | [Guardrails](V1-07-guardrails.md) | 25 min | Team permission rules |
+| 8 | [Skills, before and after](V1-08-skills-before-after.md) | 35 min | Two skills, one reading a PDF |
+| 9 | [Plugin and headless](V1-09-plugin-headless.md) | 40 min | An audit plugin and a CI review |
+| 10 | [Hand off between threads](V1-10-thread-handoff.md) | 25 min | A plan from one session, built in another |
+| 11 | [Capstone: your own problem](V1-11-capstone.md) | 90 min | A small solution to a problem from your own work |
+
+Self-study:
+
+| # | Lab | Time | You build |
+|---|---|---|---|
+| S1 | [First session](V1-S1-first-session.md) | 20 min | A first edit, undone and redone |
+| S2 | [Debug](V1-S2-debug.md) | 25 min | A root-caused fix with proof |
+| S3 | [MCP server](V1-S3-mcp.md) | 30 min | A requirements tool for the agent (after Lab 7) |
+
+## Workshop path
+
+The instructor runs Labs 1 to 11 on the big screen while you follow on your laptop: Labs 1 to 7 on Day 1, Labs 8 to 11 on Day 2.
+
+Before Lab 4, apply the Self-study 2 fix so the test suite can go green. From `labs/skyroute`:
+
+```bash
+cp ../solutions/skyroute/skyroute/route.py skyroute/
+git commit -am "Catch up: route fix"
+```
 
 ## Before any lab
 
@@ -28,7 +46,7 @@ Twelve labs on the SkyRoute flight planner (synthetic code). Each lab is 20 to 4
   git switch -c v1-labs-<yourname>
   ```
 
-- Confirm the starter in T2: `python -m unittest` ends with `FAILED (failures=1)`. That failure is the Lab 4 bug.
+- Confirm the starter in T2: `python -m unittest` ends with `FAILED (failures=1)`. That failure is the Self-study 2 bug.
 - Reset at any time: `bash labs/reset.sh` restores your last commit; `--starter` restores the original.
 
 ## SkyRoute in one minute

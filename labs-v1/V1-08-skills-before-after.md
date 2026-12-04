@@ -1,4 +1,4 @@
-# Lab 11: Skills, before and after
+# Lab 8: Skills, before and after
 
 **Time:** 35 min  **You will:** ask a custom agent to do two team tasks, add one skill per task, and ask again. One task reads a PDF.
 
@@ -13,7 +13,7 @@
 
    ```bash
    mkdir -p docs
-   cp ../../labs-v1/lab11/CR-042-fuel-policy.pdf docs/
+   cp ../../labs-v1/lab08/CR-042-fuel-policy.pdf docs/
    ```
 
    Open `docs/CR-042-fuel-policy.pdf` in a PDF viewer and skim it: four "shall" items, some notes, one example.
@@ -54,7 +54,7 @@
 
    ```bash
    mkdir -p .opencode/skills/change-request-intake/scripts
-   cp ../../labs-v1/lab11/pdf_text.py .opencode/skills/change-request-intake/scripts/
+   cp ../../labs-v1/lab08/pdf_text.py .opencode/skills/change-request-intake/scripts/
    python .opencode/skills/change-request-intake/scripts/pdf_text.py docs/CR-042-fuel-policy.pdf
    ```
 
@@ -125,7 +125,7 @@
    | "should" separated? | | |
    | Test IDs and literal values? | | |
 
-8. Commit: `git add .opencode docs && git commit -m "Lab 11: analyst and skills"`.
+8. Commit: `git add .opencode docs && git commit -m "Lab 8: analyst and skills"`.
 
 ## Why it works
 

@@ -1,4 +1,4 @@
-"""Build CR-042-fuel-policy.pdf, the synthetic change request for Lab 11. Standard library only."""
+"""Build CR-042-fuel-policy.pdf, the synthetic change request for Lab 8. Standard library only."""
 import pathlib
 import zlib
 

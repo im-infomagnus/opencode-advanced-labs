@@ -1,4 +1,4 @@
-# Lab 5: Secure review
+# Lab 4: Secure review
 
 **Time:** 35 min  **You will:** review `skyroute/report.py` for security bugs, verify each one, and fix two test-first.
 
@@ -48,7 +48,7 @@ The token in `report.py` is fake. Practise the real habit anyway: report where a
    Run python -m unittest tests.test_report and say which tests fail and why.
    ```
 
-   **Check:** attack cases fail as `FAIL`, not `ERROR`. Commit: `git add . && git commit -m "Lab 5: failing security tests"`.
+   **Check:** attack cases fail as `FAIL`, not `ERROR`. Commit: `git add . && git commit -m "Lab 4: failing security tests"`.
 
 5. **Fix.** Send:
 

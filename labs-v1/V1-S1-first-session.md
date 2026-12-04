@@ -1,4 +1,4 @@
-# Lab 1: First session
+# Self-study 1: First session
 
 **Time:** 20 min  **You will:** ask about code, make an edit, undo and redo it.
 
