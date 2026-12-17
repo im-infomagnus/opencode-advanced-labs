@@ -13,8 +13,7 @@ Eleven labs on the SkyRoute flight planner (synthetic code), in the order the wo
 | 7 | [Guardrails](V1-07-guardrails.md) | 25 min | Team permission rules |
 | 8 | [Skills, before and after](V1-08-skills-before-after.md) | 35 min | Two skills, one reading a PDF |
 | 9 | [Plugin and headless](V1-09-plugin-headless.md) | 40 min | An audit plugin and a CI review |
-| 10 | [Hand off between threads](V1-10-thread-handoff.md) | 25 min | A plan from one session, built in another |
-| 11 | [Capstone: your own problem](V1-11-capstone.md) | 140 min | A small solution to a problem from your own work |
+| 10 | [Capstone: your own problem](V1-11-capstone.md) | 140 min | A small solution to a problem from your own work |
 
 Self-study:
 
